@@ -1,0 +1,7 @@
+- git init -> Crea una repository locale .git
+- git status -> Controlla lo stato della repository
+- git add <nomefile> -> traccia un file
+- git add .ext -> traccia tutti i file con una determinata estensione
+- git add . -> traccia tutti i file
+- git rm --cached <file>.. -> rimuove uno o più file dalla staging area
+- git commit -m "messaggio del commit" -> salvo i file nella repository locale
