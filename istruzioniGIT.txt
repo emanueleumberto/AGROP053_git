@@ -5,3 +5,5 @@
 - git add . -> traccia tutti i file
 - git rm --cached <file>.. -> rimuove uno o più file dalla staging area
 - git commit -m "messaggio del commit" -> salvo i file nella repository locale
+
+Laura Patino
