@@ -5,5 +5,9 @@
 - git add . -> traccia tutti i file
 - git rm --cached <file>.. -> rimuove uno o più file dalla staging area
 - git commit -m "messaggio del commit" -> salvo i file nella repository locale
+- git branch -M main -> creo un ramo principale di nome main
+- git remote add origin https://github.com/accountgit/nomerepository.git -> collegare una repository locale con una repository remota
+- git push -u origin main -> esegue il push di tutto il contenuto della repository locale nella repository remota
+- git pull -> per scaricare in locale le modfiche contenute nella repo remota
 
-Laura Patino
+- git clone https://github.com/accountgit/nomerepository.git -> clono in locale una repository remota
